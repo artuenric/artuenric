@@ -1,6 +1,6 @@
 # Arthur Pimentel
 
-Estudante de Ciência da Computação na UFPA, pesquisador no laboratório GERCOM, desenvolvedor na DIAVI e cofundador do grupo Covil. Atuo no desenvolvimento de soluções web, mobile Android e infraestrutura de software. Você pode ver meu portifólio clicando [aqui](arthur.covildev.com).
+Estudante de Ciência da Computação na UFPA, pesquisador no laboratório GERCOM, desenvolvedor na DIAVI e cofundador do grupo Covil. Atuo no desenvolvimento de soluções web, mobile Android e infraestrutura de software. Você pode ver meu portifólio clicando [aqui](https://arthur.covildev.com).
 ## Tecnologias
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="28" height="28" valign="middle" alt="Python logo" /> <b>Python</b> &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
